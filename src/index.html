@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ru" lang="ru">
+
+@@include('./head.html', )
+
+<body>
+  @@include('header.html', )
+
+  <main>
+
+    <div class="maxwidth-theme">
+
+      <section class="section-self-about">
+        <div class="container">
+          <div class="self-about">
+            <div class="self-about__left">
+              <div class="breadcrumbs">
+                <ul>
+                  <li><a href="">Главная</a></li>
+                  <li><a href="">О компании</a></li>
+                  <li><span>Производство</span></li>
+                </ul>
+              </div>
+
+              <div class="self-about__label">ООО «Форсис»:</div>
+              <div class="self-about__title">
+                <h1>Собственное производство полного цикла</h1>
+              </div>
+              <div class="self-about__desc">
+                <p>С 2012 года мы разрабатываем уличную мебель, а в 2020 году открыли собственное производство
+                  площадью 3 500 м² в Поварове.</p>
+                <p>Наша команда профессионалов создаёт качественные, инновационные изделия, превращая любое пространство
+                  в уютное и вдохновляющее место для встреч и идей.</p>
+              </div>
+              <div class="self-about__btn">
+                <button class="custom-btn-green">Заказать консультацию</button>
+              </div>
+            </div>
+            <div class="self-about__right">
+              <picture>
+                <img src="/images/about.jpg" />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-material-factory">
+        <div class="container">
+          <div class="material-factory">
+            <div class="material-factory__title">Материалы — искусство сочетания прочности и эстетики</div>
+            <div class="material-factory__wrp">
+
+              <div class="material-factory__left">
+                <div class="material-factory__inner">
+                  <div class="material-factory__subtitle">Используем только качественные материалы</div>
+                  <div class="material-factory__desc">Металл (алюминий или сталь), ткань (полиэстер с водоотталкивающими
+                    свойствами), веревка (олефин или текстилен), наполнитель (синтепух и пенополиуретан), основание
+                    (дуб)
+                    и HPL-пластик для изготовление столов.</div>
+                </div>
+              </div>
+              <div class="material-factory__right">
+                <div class="material-factory__list">
+                  <div class="material-factory__item"> @@include('html/card-material.html') </div>
+                  <div class="material-factory__item"> @@include('html/card-material.html') </div>
+                  <div class="material-factory__item"> @@include('html/card-material.html') </div>
+                  <div class="material-factory__item"> @@include('html/card-material.html') </div>
+                  <div class="material-factory__item">
+                    <div class="card-material">
+                      <div class="card-material__icon">
+                        <span class="bgimage" style="background-image: url()"></span>
+                      </div>
+                      <div class="card-material__title">Каркас и основание (алюминий, сталь, дуб)</div>
+                      <div class="card-material__desc">Алюминий для лёгкости или сталь для ещё большей надёжности.
+                        Основу добавит тёплый и благородный дуб.</div>
+                      <div class="card-material__desc">
+                        <a href=""><button class="custom-btn-green">Заказать консультацию</button></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-procsess-create">
+        <div class="container">
+          <div class="procsess-create">
+            <div class="procsess-create__title">Процесс изготовления</div>
+            <div class="procsess-create__wrp">
+              <div class="procsess-create__left">
+                <div class="procsess-create__list">
+                  <div class="procsess-create__item"> @@include('html/list-num.html') </div>
+                </div>
+              </div>
+              <div class="procsess-create__right">
+                <div class="procsess-create-video">
+                  <div class="procsess-create-video__media"></div>
+                  <div class="procsess-create-video__title">Оборудование для производства уличной мебели</div>
+                  <div class="procsess-create-video__desc">Современная инженерная арена, где сочетаются прочность,
+                    точность и высокая производительность. В системе используют разнообразные инструменты и машины:
+                    трубогибы для формирования металлических каркасов, сварочные аппараты для надежных соединений,
+                    шлифовальные и полировальные машины для аккуратной обработки поверхностей.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-our-factory">
+        <div class="container">
+          <div class="our-factory">
+            <div class="our-factory__title">Наше производство</div>
+            <div class="our-factory__gallery">@@include('html/fc-gallery.html')</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-our-products">
+        <div class="container">
+          <div class="our-products">
+            <div class="our-products__title">Что мы делаем</div>
+            <div class="our-products__list">
+              <div class="our-products__item"> @@include('html/card-product.html') </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  @@include('footer.html', )
+
+  <link rel="stylesheet" href="/css/app.min.css">
+
+</body>
+
+</html>

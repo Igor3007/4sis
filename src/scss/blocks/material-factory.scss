@@ -1,0 +1,91 @@
+.section-material-factory {
+  padding: 60px 0;
+}
+
+.material-factory {
+
+  color: #222;
+
+  &__title {
+    @include h1;
+    padding-bottom: 40px;
+  }
+
+  &__wrp {
+    @media screen and (min-width: $w760) {
+      display: flex;
+      gap: 55px;
+    }
+  }
+
+  &__left {
+    @media screen and (min-width: $w760) {
+      width: 328px;
+    }
+  }
+
+  &__right {
+    @media screen and (min-width: $w760) {
+      width: calc(100% - 328px);
+    }
+  }
+
+  &__inner {
+    background-color: #f7f7f7;
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    min-height: 484px;
+  }
+
+  &__subtitle {
+    font-weight: 600;
+    @include h3;
+  }
+
+  &__desc {
+    font-size: 16px;
+    margin-top: auto;
+    color: #222;
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    margin: -16px;
+  }
+
+  &__item {
+    flex-basis: 360px;
+    padding: 16px;
+    flex-grow: 1;
+
+    @media screen and (min-width: $w1440) {
+      flex-basis: 540px;
+    }
+
+    @media screen and (min-width: $w992) {
+      flex-basis: 480px;
+    }
+  }
+}
+
+.card-material {
+  &__icon {
+    & span {
+      @include bgimage-contain;
+      display: inline-block;
+      width: 60px;
+      height: 60px;
+      border-radius: 8px;
+      background-color: #eee;
+    }
+  }
+
+  &__title {
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 2px;
+  }
+}
