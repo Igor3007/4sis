@@ -1,0 +1,88 @@
+.section-procsess-create {
+  padding: 60px 0;
+}
+
+.procsess-create {
+
+  color: #222;
+
+  &__title {
+    @include h1;
+    padding-bottom: 40px;
+  }
+
+  &__wrp {
+    @media screen and (min-width: $w992) {
+      display: flex;
+      gap: 60px;
+    }
+  }
+
+  &__left {
+    @media screen and (min-width: $w992) {
+      width: 70%;
+    }
+  }
+
+  &__right {
+    @media screen and (min-width: $w992) {
+      width: 30%;
+    }
+  }
+
+  &__list {
+    @media screen and (min-width: $w1200) {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+  }
+
+  &__item {
+    @media screen and (min-width: $w992) {
+      width: 48%;
+    }
+  }
+
+}
+
+.list-num {
+
+  color: #222;
+  display: flex;
+  gap: 16px;
+
+  &__title {
+    font-weight: 700;
+    font-size: 18px;
+  }
+
+  &__desc {
+    color: #333;
+    font-size: 15px;
+  }
+
+  &__digit {
+    & span {
+      background-color: #74A516;
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+}
+
+.procsess-create-video {
+  &__title {
+    font-weight: 700;
+    padding-bottom: 12px;
+    font-size: 18px;
+  }
+
+}
